@@ -3,7 +3,7 @@
 # Ibrahim Hamdy
 
 <a href="https://github.com/Ibrahim-Al-Jid">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=900&color=0EA5E9&center=true&vCenter=true&width=720&lines=AI+Engineer;I+build+multi-agent+systems;Backend+%C2%B7+Frontend+%C2%B7+Data+%C2%B7+DevOps;Tested%2C+documented%2C+shipped" alt="AI Engineer. I build multi-agent systems. Backend, frontend, data, DevOps. Tested, documented, shipped." />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=900&color=0EA5E9&center=true&vCenter=true&width=720&lines=AI+Engineer;I+build+multi-agent+systems;Security-review+agents+with+Basira;Backend+%C2%B7+Frontend+%C2%B7+Data+%C2%B7+DevOps;Tested%2C+documented%2C+shipped" alt="AI Engineer. I build multi-agent systems. Backend, frontend, data, DevOps. Tested, documented, shipped." />
 </a>
 
 **I build AI agents and the production software around them.**
@@ -25,20 +25,21 @@ I design systems where LLMs are software components, not chat boxes: agents that
 
 My work covers the whole product: agent orchestration, the API behind it, the database schema, the web or mobile client, and the Docker setup that runs it. I care about architecture that is documented, tested, and honest about what is finished.
 
-## Flagship: Warsha (private)
+## Flagship: Basira
 
-An AI software company simulation. A team of role-based agents (CEO, engineers, reviewers, QA) takes one idea, plans it, builds it, reviews it, tests it, and opens a real pull request. Merging stays a human decision.
+A multi-agent security-review workspace for web projects. Point it at HTML, a ZIP archive, a HAR capture, or a JSON snapshot, watch the agents work, and get a report in Arabic or English.
 
 <div align="center">
-  <img src="assets/warsha-flow.svg" alt="Warsha pipeline: idea, plan, route, execute, review, test gate, open PR, human merge" width="100%" />
+  <img src="assets/basira-flow.svg" alt="Basira pipeline: input, coordinator, planning, analysis, verification, reporting, report" width="100%" />
 </div>
 
-- **Rules in code.** Permissions, spending budgets, and review gates are enforced by the system, not requested in prompts.
-- **Everything is an event.** Each step is recorded with its cost and streamed to a live office UI.
-- **Verified end to end.** CI on every commit, and a full-workday scenario run against real git and a real database.
-- **Stack:** Python, FastAPI, LangGraph, PostgreSQL + pgvector, React, Vite, Docker.
+- **Live scan view.** Follow each agent role as it runs, or use the step-by-step presenter to reveal findings one at a time.
+- **100 defensive checks** in a documented catalog. Findings carry redacted evidence, line numbers, severity, and a fix.
+- **Reports people can use.** Export to HTML (Arabic or English), JSON, PDF, and SARIF.
+- **Model-optional.** Choose the provider and model in settings. If the provider fails, the scan completes with local analysis.
+- **Stack:** Python, LangGraph, PostgreSQL, SQLite, React, Vite.
 
-The code is private while it matures. I'm happy to walk through the architecture and decisions in an interview.
+[Repository](https://github.com/Ibrahim-Al-Jid/Basira) &nbsp;·&nbsp; [Arabic README](https://github.com/Ibrahim-Al-Jid/Basira/blob/main/README.ar.md)
 
 ## Projects
 
@@ -46,7 +47,7 @@ The code is private while it matures. I'm happy to walk through the architecture
 
 | Project | What it is | Stack |
 |---|---|---|
-| [**Basira**](https://github.com/Ibrahim-Al-Jid/Basira) | Security-review workspace for project files. A five-agent LangGraph pipeline runs 100 defensive checks, writes bilingual reports, exports PDF and SARIF, and falls back to local analysis if the model provider is down. | Python, LangGraph, PostgreSQL, SQLite, React |
+| **Warsha** (private) | An AI software company simulation. Role-based agents (CEO, engineers, reviewers, QA) plan, build, review, test, and open real pull requests, with permissions, budgets, and a human merge gate enforced in code. Live 3D office UI. | Python, FastAPI, LangGraph, PostgreSQL + pgvector, React, Docker |
 | [**Data-Analysis-Agent**](https://github.com/Ibrahim-Al-Jid/Data-Analysis-Agent) | Chat with a CSV. An AI analyst whose every number comes from a real Pandas tool result. | FastAPI, React, Pandas |
 | [**ReMindly-Agent**](https://github.com/Ibrahim-Al-Jid/ReMindly-Agent) | Turns raw notes into structured Markdown, with streaming, validation, and a quality review step. | FastAPI |
 | [**PyBot**](https://github.com/Ibrahim-Al-Jid/PyBot-Deep-Learning-Coding-Assistant) | Python coding assistant combining five pretrained deep learning models: query understanding, retrieval, generation, error explanation, optimization. Team project. | Python, deep learning |
@@ -57,14 +58,14 @@ The code is private while it matures. I'm happy to walk through the architecture
 |---|---|---|
 | [**Trendora Control Center**](https://github.com/Ibrahim-Al-Jid/Trendora-Control-Center) | Full-stack e-commerce platform with 131 tests and English and Arabic docs. | FastAPI, PostgreSQL, Redis, React, TypeScript, Docker Compose |
 | **Student Management System** (private) | University administration: admissions, credit-hour registration, attendance, grading, finance. Eight roles with server-enforced permissions, Arabic/English with RTL, MFA, background workers. | FastAPI, SQLAlchemy, React 19, TypeScript, PostgreSQL, nginx |
-| **Voltex** (private) | Field-sales platform: sales, inventory, attendance, performance. Two mobile apps, a supervisor dashboard, one shared API. | Expo / React Native, React, Express, Prisma, PostgreSQL |
-| **San3a** (private) | Handcrafts marketplace with a buyer storefront and an artisan portal. | TypeScript, React, D1 / SQLite, R2 |
+| **Voltex** (private) | Field-sales platform: sales, inventory, attendance, performance. Promoter and supervisor mobile apps, a supervisor web dashboard, one shared API. | Expo / React Native, React, Express, Prisma, PostgreSQL |
+| **San3a** (private) | Handmade-crafts marketplace with a buyer storefront and an artisan portal: catalog, cart, cash-on-delivery orders, reviews, and support. Arabic-first. | TypeScript, React, D1 / SQLite, R2 |
 
 ### Data science and databases
 
 | Project | What it is |
 |---|---|
-| [**Machine-Learning-Portfolio**](https://github.com/Ibrahim-Al-Jid/Machine-Learning-Portfolio) | Hub for end-to-end classification, regression and clustering projects with honest evaluation. |
+| [**Machine-Learning-Portfolio**](https://github.com/Ibrahim-Al-Jid/Machine-Learning-Portfolio) | Hub of 10 end-to-end ML projects: classification, regression, clustering, time series, NLP, fraud detection, recommenders, survival analysis, explainability, vision. Honest evaluation. |
 | [**bank-term-deposit-prediction**](https://github.com/Ibrahim-Al-Jid/bank-term-deposit-prediction) | UCI Bank Marketing, 41,188 contacts: leak-free pipeline, PR-AUC and lift, profit-based threshold, time-based validation. |
 | [**audi-car-price-prediction**](https://github.com/Ibrahim-Al-Jid/audi-car-price-prediction) | scikit-learn price model with 5-fold CV across 5 models (R² 0.96, MAE about 1,600 GBP). |
 | [**bigmart-customer-segmentation**](https://github.com/Ibrahim-Al-Jid/bigmart-customer-segmentation) | 8,523 records segmented with PCA, K-Means and DBSCAN into five business segments. |
@@ -115,7 +116,8 @@ The code is private while it matures. I'm happy to walk through the architecture
 
 ## Currently
 
-- Building **Warsha**: agent memory, a kanban board with per-agent panels, and a 3D office view.
+- Taking **Basira** toward a graduation-project standard: provider settings, live scan view, evaluation against known vulnerable apps, and a self-security review.
+- Growing **San3a** and **Voltex** with tests and documentation.
 - Going deeper on multi-agent orchestration, evaluation, and long-term agent memory.
 
 <div align="center">
