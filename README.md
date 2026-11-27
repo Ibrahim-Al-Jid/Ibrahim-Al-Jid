@@ -1,356 +1,93 @@
 <div align="center">
 
-# 👋 Hi, I'm Ibrahim Hamdy
+<img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:0f172a,100:0ea5e9" alt="" />
 
-### AI Engineer | Agentic AI Developer | Software Engineer
+# Ibrahim Hamdy
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&pause=1000&color=00F7FF&center=true&vCenter=true&width=850&lines=AI+Engineer+%26+Agentic+AI+Developer;Building+Production-Ready+AI+Agents;LLMs+%7C+Transformers+%7C+Machine+Learning;Designing+Intelligent+AI+Systems;Building+Full-Stack+AI+Products" alt="Typing SVG" />
+### AI Engineer · Agentic Systems · Full-Stack Developer
 
-<br/>
+**I build AI agents and the production software around them: backend, frontend, data, and infrastructure.**
 
-<a href="https://github.com/Ibrahim-Al-Jid">
-<img src="https://img.shields.io/badge/GitHub-Ibrahim--Al--Jid-181717?style=for-the-badge&logo=github" />
-</a>
+Cairo, Egypt &nbsp;·&nbsp; Final-year Data Science student, Helwan National University &nbsp;·&nbsp; Open to opportunities
 
-<a href="https://www.linkedin.com/in/ibrahim-al-jid1">
-<img src="https://img.shields.io/badge/LinkedIn-Ibrahim_Hamdy-0A66C2?style=for-the-badge&logo=linkedin" />
-</a>
-
-<a href="mailto:ihamdy1552005@gmail.com">
-<img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Ibrahim_Hamdy-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ibrahim-al-jid1)
+[![Email](https://img.shields.io/badge/Email-ihamdy1552005@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ihamdy1552005@gmail.com)
 
 </div>
 
 ---
 
-## 🧠 About Me
+## About
 
-I'm **Ibrahim Hamdy**, an **AI Engineer and Software Engineer** focused on building intelligent, production-oriented AI systems.
+I design systems where LLMs are software components, not chat boxes: agents that plan, call tools, keep state, and are checked by tests and review gates before anything ships.
 
-I'm currently a **final-year Data Science student** at **Helwan National University**, Faculty of **Computer Science and Information Technology**.
+My work covers the whole product. I write the agent orchestration, the API behind it, the database schema, the web or mobile client, and the Docker setup that runs it. I care about architecture that is documented, tested, and honest about what is finished.
 
-My primary focus is **Agentic AI** — designing and building AI agents and LLM-powered systems capable of reasoning, using tools, accessing external systems, maintaining context, and collaborating with other agents.
+## Featured work
 
-Alongside AI engineering, I work across **backend, frontend, databases, APIs, system design, and software architecture** to build complete AI products from idea to deployment.
+| | Project | What it is | Stack |
+|---|---|---|---|
+| 🏢 | **Warsha** (private) | An AI software company simulation. A team of role-based agents (CEO, engineers, reviewers, QA) plans, builds, reviews, tests, and opens real pull requests from a single idea. Every step is an event with a recorded cost. Enforced permissions, spending budgets, a human merge gate, and a live office UI. | Python, FastAPI, LangGraph, PostgreSQL + pgvector, React, Vite, Docker |
+| 🛡️ | [**Marsad**](https://github.com/Ibrahim-Al-Jid/Marsad) | A security-review workspace for project files. A five-agent LangGraph pipeline runs 100 defensive checks, produces bilingual (Arabic/English) reports, and exports PDF and SARIF. Falls back to local analysis if the model provider is down. | Python, LangGraph, PostgreSQL, SQLite, React |
+| 🎓 | **Student Management System** (private) | A university administration platform covering admissions, credit-hour registration, attendance, grading, advising, and finance. Eight roles with server-enforced permissions, Arabic/English with RTL, MFA, and background workers. | Python, FastAPI, SQLAlchemy, React 19, TypeScript, PostgreSQL, Docker, nginx |
+| 📱 | **Voltex** (private) | A field-sales platform for promoters and supervisors: sales, inventory, attendance, and performance, with two mobile apps, a supervisor web dashboard, and a shared API. | TypeScript, Expo / React Native, React, Express, Prisma, PostgreSQL |
+| 🧵 | **San3a** (private) | A handcrafts marketplace with buyer storefront and artisan portal: catalog and inventory, cart, cash-on-delivery orders, reviews, and support. | TypeScript, React, D1 / SQLite, R2 |
 
----
+> Some projects are private while they mature. I'm happy to walk through architecture, code, and decisions in an interview.
 
-## 🎯 Current Focus
+## Tech stack
 
-```text
-🤖 Production-Ready AI Agents
-🧠 Agentic AI Systems
-🔗 Multi-Agent Architectures
-💬 Large Language Models
-📚 RAG & Knowledge-Augmented AI
-⚙️ AI Backend Infrastructure
-🏗️ System Design & Software Architecture
-🌐 Full-Stack AI Applications
-🚀 AI SaaS Products
-```
+**AI & agents**
 
----
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+![LLM Tool Use](https://img.shields.io/badge/LLM_tool_use-0ea5e9?style=flat-square)
+![Multi-Agent](https://img.shields.io/badge/Multi--agent_orchestration-0ea5e9?style=flat-square)
+![RAG / pgvector](https://img.shields.io/badge/RAG_/_pgvector-0ea5e9?style=flat-square)
 
-## 🤖 Agentic AI & LLM Engineering
+**Backend & data**
 
-I am particularly interested in systems where LLMs move beyond simple chat interfaces and operate as intelligent software components.
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
+![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square&logo=sqlalchemy&logoColor=white)
 
-```text
-                    ┌─────────────────┐
-                    │      User       │
-                    └────────┬────────┘
-                             │
-                             ▼
-                    ┌─────────────────┐
-                    │    AI Agent     │
-                    └────────┬────────┘
-                             │
-              ┌──────────────┼──────────────┐
-              │              │              │
-              ▼              ▼              ▼
-         ┌─────────┐    ┌─────────┐    ┌─────────┐
-         │  Tools  │    │ Memory  │    │   RAG   │
-         └─────────┘    └─────────┘    └─────────┘
-              │              │              │
-              └──────────────┼──────────────┘
-                             │
-                             ▼
-                    ┌─────────────────┐
-                    │ External APIs   │
-                    │ & Services      │
-                    └─────────────────┘
-```
+**Frontend & mobile**
 
-### Areas I'm focused on
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![React Native](https://img.shields.io/badge/React_Native_/_Expo-000020?style=flat-square&logo=expo&logoColor=white)
 
-- AI Agents
-- Agentic Workflows
-- Multi-Agent Systems
-- LLM Applications
-- Tool Calling
-- Agent Memory
-- Planning & Reasoning
-- Retrieval-Augmented Generation
-- Agent Orchestration
-- Knowledge-Augmented AI
-- AI Automation
-- LLM-powered Software Systems
+**DevOps & quality**
 
----
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![nginx](https://img.shields.io/badge/nginx-009639?style=flat-square&logo=nginx&logoColor=white)
+![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
 
-# 🛠️ Tech Stack
+## How I work
 
-## 🤖 AI / Machine Learning
+- **Architecture first.** Each project has a living architecture document, written decisions, and a staged plan.
+- **Rules in code, not in prompts.** Permissions, budgets, and review gates are enforced by the system, so agents cannot skip them.
+- **Tested and verified.** CI on every commit, integration tests against real databases, and docs kept in sync with the code.
+- **Bilingual products.** Arabic and English interfaces with proper RTL support.
 
-<p align="center">
+## Currently
 
-<img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,sklearn" />
-
-</p>
-
-**Technologies & Concepts**
-
-`Python` • `PyTorch` • `TensorFlow` • `Scikit-learn` • `Machine Learning` • `Deep Learning` • `LLMs` • `Transformers`
-
----
-
-## 🕸️ Agentic AI
-
-<p align="center">
-
-<img src="https://img.shields.io/badge/LangChain-111111?style=for-the-badge&logo=langchain&logoColor=white"/>
-<img src="https://img.shields.io/badge/LangGraph-111111?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/CrewAI-111111?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/AutoGen-111111?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/LLMs-111111?style=for-the-badge&logo=openai&logoColor=white"/>
-
-</p>
-
-`LangChain` • `LangGraph` • `CrewAI` • `AutoGen` • `LLM Integration`
-
----
-
-## ⚙️ Backend Engineering
-
-<p align="center">
-
-<img src="https://skillicons.dev/icons?i=fastapi,nodejs,postgres,mongodb,docker" />
-
-</p>
-
-`FastAPI` • `Node.js` • `PostgreSQL` • `MongoDB` • `Docker`
-
----
-
-## 🌐 Frontend Development
-
-<p align="center">
-
-<img src="https://skillicons.dev/icons?i=js,ts,react,nextjs" />
-
-</p>
-
-`JavaScript` • `TypeScript` • `React` • `Next.js`
-
----
-
-## 💻 Programming Languages
-
-<p align="center">
-
-<img src="https://skillicons.dev/icons?i=python,js,ts" />
-
-</p>
-
----
-
-## 🏗️ Software Engineering
-
-Beyond AI models, I'm interested in engineering the complete systems around them.
-
-```text
-Idea
- │
- ▼
-Requirements
- │
- ▼
-System Design
- │
- ▼
-AI Architecture
- │
- ├── LLMs
- ├── Agents
- ├── RAG
- ├── Tools
- └── Memory
- │
- ▼
-Backend Architecture
- │
- ├── APIs
- ├── Authentication
- ├── Business Logic
- └── Databases
- │
- ▼
-Frontend
- │
- ▼
-Testing & Infrastructure
- │
- ▼
-Docker / Deployment
- │
- ▼
-Production AI Product
-```
-
-### Engineering interests
-
-- System Design
-- Software Architecture
-- Backend Architecture
-- API Design
-- Database Design
-- Modular Systems
-- Scalable AI Applications
-- Clean Architecture
-- AI System Architecture
-- SaaS Architecture
-
----
-
-## 🚀 What I Want to Build
-
-I'm interested in creating:
-
-```text
-🤖 AI Agents
-🧠 Intelligent Systems
-☁️ AI SaaS Platforms
-⚡ Automation Systems
-🛠️ AI Developer Tools
-🌐 Full-Stack AI Applications
-🔗 Multi-Agent Platforms
-📊 Data & ML Products
-```
-
-My goal is to bridge the gap between **AI research, software engineering, and real-world products**.
-
----
-
-## 🔬 Currently Exploring
-
-```python
-ibrahim = {
-    "role": "AI Engineer",
-    "primary_focus": "Agentic AI",
-
-    "ai": [
-        "AI Agents",
-        "LLMs",
-        "Transformers",
-        "Machine Learning",
-        "Deep Learning",
-        "Multi-Agent Systems",
-    ],
-
-    "engineering": [
-        "Backend Engineering",
-        "Full-Stack Development",
-        "System Design",
-        "Software Architecture",
-    ],
-
-    "goal": "Build production-ready intelligent systems"
-}
-```
-
----
-
-## 📂 Projects
-
-I'm currently organizing and documenting my projects before publishing them on GitHub.
-
-Projects will mainly focus on:
-
-- 🤖 AI Agents
-- 🕸️ Multi-Agent Systems
-- 🧠 LLM Applications
-- ☁️ AI SaaS Platforms
-- ⚙️ Backend Systems
-- 🌐 Full-Stack AI Products
-- 📊 Machine Learning
-- 🏗️ AI System Architecture
-- ⚡ Intelligent Automation
-
-> **Projects and detailed technical documentation are coming soon.**
-
----
-
-# 📊 GitHub Analytics
+- 🏢 Building **Warsha**: agent memory, a kanban board and per-agent panels, and a 3D office.
+- 🔬 Going deeper on multi-agent orchestration, evaluation, and long-term agent memory.
 
 <div align="center">
 
-<img height="175" src="https://github-readme-stats.vercel.app/api?username=Ibrahim-Al-Jid&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
-
-<img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ibrahim-Al-Jid&layout=compact&theme=tokyonight&hide_border=true" />
-
-</div>
-
 ---
 
-## 🔥 Contribution Streak
+**Let's build something intelligent.** &nbsp; [LinkedIn](https://www.linkedin.com/in/ibrahim-al-jid1) · [Email](mailto:ihamdy1552005@gmail.com)
 
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=Ibrahim-Al-Jid&theme=tokyonight&hide_border=true" />
-
-</div>
-
----
-
-## 📈 Contribution Activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Ibrahim-Al-Jid&theme=tokyo-night&hide_border=true" />
-
-</div>
-
----
-
-## 🌐 Connect With Me
-
-<div align="center">
-
-<a href="https://github.com/Ibrahim-Al-Jid">
-<img src="https://img.shields.io/badge/GitHub-Ibrahim--Al--Jid-181717?style=for-the-badge&logo=github" />
-</a>
-
-<a href="https://www.linkedin.com/in/ibrahim-al-jid1">
-<img src="https://img.shields.io/badge/LinkedIn-Connect_With_Me-0A66C2?style=for-the-badge&logo=linkedin" />
-</a>
-
-<a href="mailto:ihamdy1552005@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-ihamdy1552005-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
-
-</div>
-
----
-
-<div align="center">
-
-### 🤖 Building Intelligent Systems, One Agent at a Time.
-
-**AI Agents • LLMs • Machine Learning • Software Engineering • System Design**
-
-<br/>
-
-![Profile Views](https://komarev.com/ghpvc/?username=Ibrahim-Al-Jid&style=for-the-badge)
+<img src="https://capsule-render.vercel.app/api?type=waving&height=90&color=0:0ea5e9,100:0f172a&section=footer" alt="" />
 
 </div>
