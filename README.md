@@ -1,17 +1,18 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:0f172a,100:0ea5e9" alt="" />
-
 # Ibrahim Hamdy
 
-### AI Engineer · Agentic Systems · Full-Stack Developer
+<a href="https://github.com/Ibrahim-Al-Jid">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=900&color=0EA5E9&center=true&vCenter=true&width=720&lines=AI+Engineer;I+build+multi-agent+systems;Backend+%C2%B7+Frontend+%C2%B7+Data+%C2%B7+DevOps;Tested%2C+documented%2C+shipped" alt="AI Engineer. I build multi-agent systems. Backend, frontend, data, DevOps. Tested, documented, shipped." />
+</a>
 
-**I build AI agents and the production software around them: backend, frontend, data, and infrastructure.**
+**I build AI agents and the production software around them.**
 
 Cairo, Egypt &nbsp;·&nbsp; Final-year Data Science student, Helwan National University &nbsp;·&nbsp; Open to opportunities
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Ibrahim_Hamdy-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ibrahim-al-jid1)
 [![Email](https://img.shields.io/badge/Email-ihamdy1552005@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ihamdy1552005@gmail.com)
+[![العربية](https://img.shields.io/badge/%D8%A7%D9%84%D9%86%D8%B3%D8%AE%D8%A9-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-0ea5e9?style=for-the-badge)](README.ar.md)
 
 </div>
 
@@ -21,73 +22,105 @@ Cairo, Egypt &nbsp;·&nbsp; Final-year Data Science student, Helwan National Uni
 
 I design systems where LLMs are software components, not chat boxes: agents that plan, call tools, keep state, and are checked by tests and review gates before anything ships.
 
-My work covers the whole product. I write the agent orchestration, the API behind it, the database schema, the web or mobile client, and the Docker setup that runs it. I care about architecture that is documented, tested, and honest about what is finished.
+My work covers the whole product: agent orchestration, the API behind it, the database schema, the web or mobile client, and the Docker setup that runs it. I care about architecture that is documented, tested, and honest about what is finished.
 
-## Featured work
+## Flagship: Warsha (private)
 
-| | Project | What it is | Stack |
-|---|---|---|---|
-| 🏢 | **Warsha** (private) | An AI software company simulation. A team of role-based agents (CEO, engineers, reviewers, QA) plans, builds, reviews, tests, and opens real pull requests from a single idea. Every step is an event with a recorded cost. Enforced permissions, spending budgets, a human merge gate, and a live office UI. | Python, FastAPI, LangGraph, PostgreSQL + pgvector, React, Vite, Docker |
-| 🛡️ | [**Marsad**](https://github.com/Ibrahim-Al-Jid/Marsad) | A security-review workspace for project files. A five-agent LangGraph pipeline runs 100 defensive checks, produces bilingual (Arabic/English) reports, and exports PDF and SARIF. Falls back to local analysis if the model provider is down. | Python, LangGraph, PostgreSQL, SQLite, React |
-| 🎓 | **Student Management System** (private) | A university administration platform covering admissions, credit-hour registration, attendance, grading, advising, and finance. Eight roles with server-enforced permissions, Arabic/English with RTL, MFA, and background workers. | Python, FastAPI, SQLAlchemy, React 19, TypeScript, PostgreSQL, Docker, nginx |
-| 📱 | **Voltex** (private) | A field-sales platform for promoters and supervisors: sales, inventory, attendance, and performance, with two mobile apps, a supervisor web dashboard, and a shared API. | TypeScript, Expo / React Native, React, Express, Prisma, PostgreSQL |
-| 🧵 | **San3a** (private) | A handcrafts marketplace with buyer storefront and artisan portal: catalog and inventory, cart, cash-on-delivery orders, reviews, and support. | TypeScript, React, D1 / SQLite, R2 |
+An AI software company simulation. A team of role-based agents (CEO, engineers, reviewers, QA) takes one idea, plans it, builds it, reviews it, tests it, and opens a real pull request. Merging stays a human decision.
 
-> Some projects are private while they mature. I'm happy to walk through architecture, code, and decisions in an interview.
+<div align="center">
+  <img src="assets/warsha-flow.svg" alt="Warsha pipeline: idea, plan, route, execute, review, test gate, open PR, human merge" width="100%" />
+</div>
+
+- **Rules in code.** Permissions, spending budgets, and review gates are enforced by the system, not requested in prompts.
+- **Everything is an event.** Each step is recorded with its cost and streamed to a live office UI.
+- **Verified end to end.** CI on every commit, and a full-workday scenario run against real git and a real database.
+- **Stack:** Python, FastAPI, LangGraph, PostgreSQL + pgvector, React, Vite, Docker.
+
+The code is private while it matures. I'm happy to walk through the architecture and decisions in an interview.
+
+## Projects
+
+### AI and agents
+
+| Project | What it is | Stack |
+|---|---|---|
+| [**Marsad**](https://github.com/Ibrahim-Al-Jid/Marsad) | Security-review workspace for project files. A five-agent LangGraph pipeline runs 100 defensive checks, writes bilingual reports, exports PDF and SARIF, and falls back to local analysis if the model provider is down. | Python, LangGraph, PostgreSQL, SQLite, React |
+| [**Data-Analysis-Agent**](https://github.com/Ibrahim-Al-Jid/Data-Analysis-Agent) | Chat with a CSV. An AI analyst whose every number comes from a real Pandas tool result. | FastAPI, React, Pandas |
+| [**ReMindly-Agent**](https://github.com/Ibrahim-Al-Jid/ReMindly-Agent) | Turns raw notes into structured Markdown, with streaming, validation, and a quality review step. | FastAPI |
+| [**PyBot**](https://github.com/Ibrahim-Al-Jid/PyBot-Deep-Learning-Coding-Assistant) | Python coding assistant combining five pretrained deep learning models: query understanding, retrieval, generation, error explanation, optimization. Team project. | Python, deep learning |
+
+### Full-stack products
+
+| Project | What it is | Stack |
+|---|---|---|
+| [**Trendora Control Center**](https://github.com/Ibrahim-Al-Jid/Trendora-Control-Center) | Full-stack e-commerce platform with 131 tests and English and Arabic docs. | FastAPI, PostgreSQL, Redis, React, TypeScript, Docker Compose |
+| **Student Management System** (private) | University administration: admissions, credit-hour registration, attendance, grading, finance. Eight roles with server-enforced permissions, Arabic/English with RTL, MFA, background workers. | FastAPI, SQLAlchemy, React 19, TypeScript, PostgreSQL, nginx |
+| **Voltex** (private) | Field-sales platform: sales, inventory, attendance, performance. Two mobile apps, a supervisor dashboard, one shared API. | Expo / React Native, React, Express, Prisma, PostgreSQL |
+| **San3a** (private) | Handcrafts marketplace with a buyer storefront and an artisan portal. | TypeScript, React, D1 / SQLite, R2 |
+
+### Data science and databases
+
+| Project | What it is |
+|---|---|
+| [**Machine-Learning-Portfolio**](https://github.com/Ibrahim-Al-Jid/Machine-Learning-Portfolio) | Hub for end-to-end classification, regression and clustering projects with honest evaluation. |
+| [**bank-term-deposit-prediction**](https://github.com/Ibrahim-Al-Jid/bank-term-deposit-prediction) | UCI Bank Marketing, 41,188 contacts: leak-free pipeline, PR-AUC and lift, profit-based threshold, time-based validation. |
+| [**audi-car-price-prediction**](https://github.com/Ibrahim-Al-Jid/audi-car-price-prediction) | scikit-learn price model with 5-fold CV across 5 models (R² 0.96, MAE about 1,600 GBP). |
+| [**bigmart-customer-segmentation**](https://github.com/Ibrahim-Al-Jid/bigmart-customer-segmentation) | 8,523 records segmented with PCA, K-Means and DBSCAN into five business segments. |
+| [**covid19-global-analysis**](https://github.com/Ibrahim-Al-Jid/covid19-global-analysis) | 210 countries: Lasso/RFE, hypothesis tests, distribution fits, PCA, Power BI dashboard. |
+| [**power-bi-analytics-portfolio**](https://github.com/Ibrahim-Al-Jid/power-bi-analytics-portfolio) | Five Power BI projects with DAX measures, dashboards, and written findings. |
+| [**oracle-university-database**](https://github.com/Ibrahim-Al-Jid/oracle-university-database) | Oracle XE registration database in SQL and PL/SQL: triggers, auto grading, least-privilege users, 30 self-checking tests. |
+| [**company-database-design**](https://github.com/Ibrahim-Al-Jid/company-database-design) | End-to-end design: ERD, relational mapping, T-SQL schema, seed data, 12 analytical queries. |
+
+### Security and systems
+
+| Project | What it is |
+|---|---|
+| [**hnu-secure-student-records-system**](https://github.com/Ibrahim-Al-Jid/hnu-secure-student-records-system) | Database-centric security: RBAC, multilevel security (Bell-LaPadula), AES-256, SHA2-256, stored-procedure-only access, auditing. |
+| [**hnu-campus-network-packet-tracer**](https://github.com/Ibrahim-Al-Jid/hnu-campus-network-packet-tracer) | Four-building campus network in Cisco Packet Tracer: 12 VLANs, /26 subnets, RIP, Telnet management. |
+| [**algorithm-problems-python**](https://github.com/Ibrahim-Al-Jid/algorithm-problems-python) | Ten classic problems with optimized solutions, complexity analysis, and unit tests. |
 
 ## Tech stack
 
-**AI & agents**
+<p>
+  <img src="https://skillicons.dev/icons?i=python,fastapi,nodejs,express,postgres,sqlite,redis,prisma&perline=9" alt="Python, FastAPI, Node.js, Express, PostgreSQL, SQLite, Redis, Prisma" /><br />
+  <img src="https://skillicons.dev/icons?i=ts,react,vite,tailwind,docker,nginx,githubactions,git&perline=9" alt="TypeScript, React, Vite, Tailwind, Docker, nginx, GitHub Actions, Git" />
+</p>
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
-![LLM Tool Use](https://img.shields.io/badge/LLM_tool_use-0ea5e9?style=flat-square)
-![Multi-Agent](https://img.shields.io/badge/Multi--agent_orchestration-0ea5e9?style=flat-square)
+![Multi-agent](https://img.shields.io/badge/Multi--agent_orchestration-0ea5e9?style=flat-square)
+![LLM tool use](https://img.shields.io/badge/LLM_tool_use-0ea5e9?style=flat-square)
 ![RAG / pgvector](https://img.shields.io/badge/RAG_/_pgvector-0ea5e9?style=flat-square)
-
-**Backend & data**
-
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
-![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
-![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square&logo=sqlalchemy&logoColor=white)
-
-**Frontend & mobile**
-
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 ![React Native](https://img.shields.io/badge/React_Native_/_Expo-000020?style=flat-square&logo=expo&logoColor=white)
-
-**DevOps & quality**
-
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-![nginx](https://img.shields.io/badge/nginx-009639?style=flat-square&logo=nginx&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square&logo=sqlalchemy&logoColor=white)
 ![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
 
 ## How I work
 
 - **Architecture first.** Each project has a living architecture document, written decisions, and a staged plan.
-- **Rules in code, not in prompts.** Permissions, budgets, and review gates are enforced by the system, so agents cannot skip them.
-- **Tested and verified.** CI on every commit, integration tests against real databases, and docs kept in sync with the code.
-- **Bilingual products.** Arabic and English interfaces with proper RTL support.
+- **Rules in code, not in prompts.** Permissions, budgets, and review gates are enforced by the system.
+- **Tested and verified.** CI on every commit, integration tests against real databases, docs kept in sync with code.
+- **Bilingual.** English and Arabic documentation and interfaces, with proper RTL support.
+
+## Activity
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=Ibrahim-Al-Jid&background=0F172A&hide_border=true&ring=0EA5E9&fire=0EA5E9&currStreakLabel=0EA5E9&currStreakNum=E2E8F0&sideNums=E2E8F0&sideLabels=94A3B8&dates=64748B" alt="GitHub contribution streak" height="170" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ibrahim-Al-Jid&layout=compact&hide_border=true&bg_color=0f172a&title_color=0ea5e9&text_color=e2e8f0&langs_count=8" alt="Most used languages" height="170" />
+</div>
 
 ## Currently
 
-- 🏢 Building **Warsha**: agent memory, a kanban board and per-agent panels, and a 3D office.
-- 🔬 Going deeper on multi-agent orchestration, evaluation, and long-term agent memory.
+- Building **Warsha**: agent memory, a kanban board with per-agent panels, and a 3D office view.
+- Going deeper on multi-agent orchestration, evaluation, and long-term agent memory.
 
 <div align="center">
 
 ---
 
 **Let's build something intelligent.** &nbsp; [LinkedIn](https://www.linkedin.com/in/ibrahim-al-jid1) · [Email](mailto:ihamdy1552005@gmail.com)
-
-<img src="https://capsule-render.vercel.app/api?type=waving&height=90&color=0:0ea5e9,100:0f172a&section=footer" alt="" />
 
 </div>
