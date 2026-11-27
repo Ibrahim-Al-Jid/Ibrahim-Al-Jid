@@ -10,6 +10,7 @@
 
 Cairo, Egypt &nbsp;·&nbsp; Final-year Data Science student, Helwan National University &nbsp;·&nbsp; Open to opportunities
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-ibrahim--al--jid.github.io-0ea5e9?style=for-the-badge&logo=githubpages&logoColor=white)](https://ibrahim-al-jid.github.io)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Ibrahim_Hamdy-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ibrahim-al-jid1)
 [![Email](https://img.shields.io/badge/Email-ihamdy1552005@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ihamdy1552005@gmail.com)
 [![العربية](https://img.shields.io/badge/%D8%A7%D9%84%D9%86%D8%B3%D8%AE%D8%A9-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-0ea5e9?style=for-the-badge)](README.ar.md)
@@ -45,7 +46,7 @@ The code is private while it matures. I'm happy to walk through the architecture
 
 | Project | What it is | Stack |
 |---|---|---|
-| [**Marsad**](https://github.com/Ibrahim-Al-Jid/Marsad) | Security-review workspace for project files. A five-agent LangGraph pipeline runs 100 defensive checks, writes bilingual reports, exports PDF and SARIF, and falls back to local analysis if the model provider is down. | Python, LangGraph, PostgreSQL, SQLite, React |
+| [**Basira**](https://github.com/Ibrahim-Al-Jid/Basira) | Security-review workspace for project files. A five-agent LangGraph pipeline runs 100 defensive checks, writes bilingual reports, exports PDF and SARIF, and falls back to local analysis if the model provider is down. | Python, LangGraph, PostgreSQL, SQLite, React |
 | [**Data-Analysis-Agent**](https://github.com/Ibrahim-Al-Jid/Data-Analysis-Agent) | Chat with a CSV. An AI analyst whose every number comes from a real Pandas tool result. | FastAPI, React, Pandas |
 | [**ReMindly-Agent**](https://github.com/Ibrahim-Al-Jid/ReMindly-Agent) | Turns raw notes into structured Markdown, with streaming, validation, and a quality review step. | FastAPI |
 | [**PyBot**](https://github.com/Ibrahim-Al-Jid/PyBot-Deep-Learning-Coding-Assistant) | Python coding assistant combining five pretrained deep learning models: query understanding, retrieval, generation, error explanation, optimization. Team project. | Python, deep learning |
