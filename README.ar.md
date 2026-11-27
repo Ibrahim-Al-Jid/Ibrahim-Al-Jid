@@ -6,7 +6,7 @@
 
 القاهرة، مصر · طالب سنة أخيرة علوم بيانات، جامعة حلوان الأهلية · متاح لفرص العمل
 
-[LinkedIn](https://www.linkedin.com/in/ibrahim-al-jid1) · [ihamdy1552005@gmail.com](mailto:ihamdy1552005@gmail.com) · [English](README.md)
+[LinkedIn](https://www.linkedin.com/in/ibrahim-al-jid1) · [ihamdy1552005@gmail.com](mailto:ihamdy1552005@gmail.com) · [الموقع](https://ibrahim-al-jid.github.io) · [English](README.md)
 
 ## نبذة
 
@@ -26,7 +26,7 @@
 
 ## مشاريع أخرى
 
-- [**مرصد (Marsad)**](https://github.com/Ibrahim-Al-Jid/Marsad): مساحة مراجعة أمنية لملفات المشروع بخمسة وكلاء LangGraph و100 فحص دفاعي وتقارير ثنائية اللغة.
+- [**بصيرة (Basira)**](https://github.com/Ibrahim-Al-Jid/Basira): مساحة مراجعة أمنية لملفات المشروع بخمسة وكلاء LangGraph و100 فحص دفاعي وتقارير ثنائية اللغة.
 - [**Data-Analysis-Agent**](https://github.com/Ibrahim-Al-Jid/Data-Analysis-Agent): محلل بيانات بالذكاء الاصطناعي لملفات CSV، كل رقم فيه من نتيجة Pandas حقيقية.
 - [**ReMindly-Agent**](https://github.com/Ibrahim-Al-Jid/ReMindly-Agent): يحوّل الملاحظات الخام إلى Markdown منظم.
 - [**Trendora Control Center**](https://github.com/Ibrahim-Al-Jid/Trendora-Control-Center): منصة تجارة إلكترونية متكاملة بـ 131 اختبارًا.
