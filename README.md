@@ -128,7 +128,7 @@ Each of these states its own limits in its README, including where the data is s
 
 ## Currently
 
-- Building a private security-review product: scan a repository ZIP or a GitHub repository with Semgrep, OSV and model review, then produce a report with confidence and suggested fixes.
+- Building a private product for security review of code and web projects.
 - Finishing the **Information Modeling** set: ten database projects, each with its own repository and documentation.
 - Going deeper on multi-agent orchestration, evaluation, and long-term agent memory.
 
