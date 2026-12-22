@@ -6,7 +6,7 @@
 
 القاهرة، مصر · طالب سنة أخيرة علوم بيانات، جامعة حلوان الأهلية · متاح لفرص العمل
 
-[LinkedIn](https://www.linkedin.com/in/ibrahim-al-jid1) · [ihamdy1552005@gmail.com](mailto:ihamdy1552005@gmail.com) · [الموقع](https://ibrahim-al-jid.github.io) · [English](README.md)
+[LinkedIn](https://www.linkedin.com/in/ibrahim-al-jid) · [ihamdy1552005@gmail.com](mailto:ihamdy1552005@gmail.com) · [الموقع](https://ibrahim-al-jid.github.io) · [English](README.md)
 
 ## نبذة
 
