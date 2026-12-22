@@ -3,10 +3,10 @@
 # Ibrahim Hamdy
 
 <a href="https://github.com/Ibrahim-Al-Jid">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=900&color=0EA5E9&center=true&vCenter=true&width=720&lines=AI+Engineer;I+build+multi-agent+systems;Security-review+agents+with+Basira;Backend+%C2%B7+Frontend+%C2%B7+Data+%C2%B7+DevOps;Tested%2C+documented%2C+shipped" alt="AI Engineer. I build multi-agent systems. Backend, frontend, data, DevOps. Tested, documented, shipped." />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=900&color=0EA5E9&center=true&vCenter=true&width=720&lines=AI+Engineer;Evidence-first+security+review;Multi-agent+systems;Full-stack+products;Data+engineering;Tested%2C+documented%2C+shipped" alt="AI Engineer. Evidence-first security review. Multi-agent systems. Full-stack products. Data engineering. Tested, documented, shipped." />
 </a>
 
-**I build AI agents and the production software around them.**
+**I build AI systems and the production software around them.**
 
 Cairo, Egypt &nbsp;·&nbsp; Final-year Data Science student, Helwan National University &nbsp;·&nbsp; Open to opportunities
 
@@ -23,7 +23,24 @@ Cairo, Egypt &nbsp;·&nbsp; Final-year Data Science student, Helwan National Uni
 
 I design systems where LLMs are software components, not chat boxes: agents that plan, call tools, keep state, and are checked by tests and review gates before anything ships.
 
-My work covers the whole product: agent orchestration, the API behind it, the database schema, the web or mobile client, and the Docker setup that runs it. I care about architecture that is documented, tested, and honest about what is finished.
+My work covers the whole product: agent orchestration, the API behind it, the database schema, the web or mobile client, and the Docker setup that runs it. Lately that has meant security review tooling, a field-sales platform, an Android game, and a streaming data pipeline. I care about architecture that is documented, tested, and honest about what is finished.
+
+## Building now: TraceX
+
+An evidence-first security review tool for source code, built with a team. Give it a project and it runs registered analysers inside a sandbox; every finding points at the file, the line and the digest behind it, and every run publishes a coverage record that says what was read, what was skipped and why.
+
+<div align="center">
+  <img src="assets/tracex-flow.svg" alt="TraceX pipeline: source, plan, run, evidence, coverage, report" width="100%" />
+</div>
+
+- **78 capabilities over 50 weaknesses**, running 7 tools at pinned versions: Semgrep, OSV-Scanner, Gitleaks, Trivy, Dockerfile checks and two in-house analysers for request-to-sink flows and npm/PyPI packaging.
+- **A finding needs a locator that resolves** in the pinned snapshot. A candidate that cannot be pointed at evidence is not reported as a finding.
+- **Coverage, not silence.** A check that did not run is recorded with its reason, so a partial run says so instead of looking clean.
+- **60 API operations**, 27 of them mutating, 17 taking an idempotency key, with a generated TypeScript client and an authorization matrix the tests drive route by route.
+- **Phases 1 and 2 are delivered** (the review product and the engine). Phases 3 and 4 are specified in the blueprint and not built, and the delivery chapter says so per item.
+- **Stack:** Python, FastAPI, PostgreSQL, React, Semgrep, OSV-Scanner, Gitleaks, Trivy, Docker. AGPL-3.0.
+
+[Repository](https://github.com/Ibrahim-Al-Jid/tracex) &nbsp;·&nbsp; [Design blueprint](https://github.com/Ibrahim-Al-Jid/tracex/tree/main/docs/blueprint)
 
 ## Flagship: Basira
 
@@ -44,6 +61,21 @@ A multi-agent security-review workspace for web projects. Point it at a reposito
 
 ## Selected projects
 
+### Products
+
+| Project | What it is | Stack |
+|---|---|---|
+| **Targo** (private) | Field-sales workspace for promoters and supervisors: enrollment and sessions, branches and targets, catalog and stock with traceable movements, location-aware attendance with shelf photos, performance reviews, and branded PDF and Excel reports. Promoter and supervisor mobile apps, a supervisor web app and an Arabic owner console over one API. 132 API test files in CI, 284 promoter and 264 supervisor-mobile unit tests, the Docker stack smoke-tested on 3 December 2026. | Expo / React Native, React, Express, Prisma, PostgreSQL |
+| [**Trendora Control Center**](https://github.com/Ibrahim-Al-Jid/Trendora-Control-Center) | Full-stack e-commerce platform with 131 tests and English and Arabic docs. | FastAPI, PostgreSQL, Redis, React, TypeScript, Docker Compose |
+| **Student Management System** (private) | University administration: admissions, credit-hour registration, attendance, grading, finance. Eight roles with server-enforced permissions, Arabic/English with RTL, MFA, background workers. | FastAPI, SQLAlchemy, React 19, TypeScript, PostgreSQL, nginx |
+| **San3a** (private) | Handmade-crafts marketplace with a buyer storefront and an artisan portal: catalog, cart, cash-on-delivery orders, reviews, and support. Arabic-first. | TypeScript, React, D1 / SQLite, R2 |
+
+### Mobile and games
+
+| Project | What it is | Stack |
+|---|---|---|
+| [**Mashwar**](https://github.com/Ibrahim-Al-Jid/mashwar) | An offline Android delivery game set in Cairo. Drive a motorcycle, a tuk-tuk or a microbus, take customer orders and deliver them across the districts, with the metro as a system, a clock, traffic, fares, night and weather. No server, no account, no network, and the APK requests no permissions. Phases 1 to 6 are closed at v0.6.0 and the headless suite is 135 test files; phases 7 to 10 cover audio, onboarding and accessibility, the phone, and release. | Godot 4.7.2, GDScript |
+
 ### AI and agents
 
 | Project | What it is | Stack |
@@ -54,14 +86,11 @@ A multi-agent security-review workspace for web projects. Point it at a reposito
 | [**ReMindly-Agent**](https://github.com/Ibrahim-Al-Jid/ReMindly-Agent) | Turns raw notes into structured Markdown, with streaming, validation, and a quality review step. | FastAPI |
 | [**robot-delivery-dqn**](https://github.com/Ibrahim-Al-Jid/robot-delivery-dqn) | A 6x6 grid-world delivery game with two Deep Q-Network agents trained to play it. | Python, PyTorch, Tkinter |
 
-### Full-stack products
+### Data engineering
 
 | Project | What it is | Stack |
 |---|---|---|
-| [**Trendora Control Center**](https://github.com/Ibrahim-Al-Jid/Trendora-Control-Center) | Full-stack e-commerce platform with 131 tests and English and Arabic docs. | FastAPI, PostgreSQL, Redis, React, TypeScript, Docker Compose |
-| **Student Management System** (private) | University administration: admissions, credit-hour registration, attendance, grading, finance. Eight roles with server-enforced permissions, Arabic/English with RTL, MFA, background workers. | FastAPI, SQLAlchemy, React 19, TypeScript, PostgreSQL, nginx |
-| **Voltex** (private) | Field-sales platform: sales, inventory, attendance, performance. Promoter and supervisor mobile apps, a supervisor web dashboard, one shared API. | Expo / React Native, React, Express, Prisma, PostgreSQL |
-| **San3a** (private) | Handmade-crafts marketplace with a buyer storefront and an artisan portal: catalog, cart, cash-on-delivery orders, reviews, and support. Arabic-first. | TypeScript, React, D1 / SQLite, R2 |
+| [**nile-delta-flights**](https://github.com/Ibrahim-Al-Jid/nile-delta-flights) | Live aircraft traffic over Cairo and the Nile Delta. NiFi polls the OpenSky Network states endpoint every five minutes for a fixed bounding box, keeps the airborne records and publishes one JSON message per aircraft to Kafka; Spark Structured Streaming reads the topic and prints, per five-minute window and origin country, the aircraft count with average altitude and velocity. A saved real OpenSky response drives an offline demo, and 14 filter tests run over it. | NiFi, Kafka, Spark Structured Streaming, PySpark |
 
 ### Data science and databases
 
@@ -80,6 +109,13 @@ A multi-agent security-review workspace for web projects. Point it at a reposito
 | [**hnu-secure-student-records-system**](https://github.com/Ibrahim-Al-Jid/hnu-secure-student-records-system) | Database-centric security: RBAC, multilevel security (Bell-LaPadula), AES-256, SHA2-256, stored-procedure-only access, auditing. |
 | [**hnu-campus-network-packet-tracer**](https://github.com/Ibrahim-Al-Jid/hnu-campus-network-packet-tracer) | Four-building campus network in Cisco Packet Tracer: 12 VLANs, /26 subnets, RIP, Telnet management. |
 | [**algorithm-problems-python**](https://github.com/Ibrahim-Al-Jid/algorithm-problems-python) | Ten classic problems with optimized solutions, complexity analysis, and unit tests. |
+
+### Team and coursework
+
+| Project | What it is |
+|---|---|
+| [**rl-traffic-signal-control**](https://github.com/ZeinbAhmed21/rl-traffic-signal-control) | A team RL course project on four connected intersections in a 2x2 SUMO grid, one parameter-shared PPO agent per junction plus a DQN comparison, with permutation importance and integrated gradients explaining the decisions. The honest result is in the README: the gain comes from the shortest legal cycle, and a hand-written three-line controller reproduces it, so the write-up says the failure is in the learner rather than in the environment. |
+| [**newsgroups-text-classification**](https://github.com/Ibrahim-Al-Jid/newsgroups-text-classification) | 20-class text classification with a by-date split, cross-validated model choice, and a measured header leak (86% against 72% honest). |
 
 ## Research in progress
 
@@ -104,6 +140,10 @@ Each of these states its own limits in its README, including where the data is s
 ![LLM tool use](https://img.shields.io/badge/LLM_tool_use-0ea5e9?style=flat-square)
 ![RAG / pgvector](https://img.shields.io/badge/RAG_/_pgvector-0ea5e9?style=flat-square)
 ![React Native](https://img.shields.io/badge/React_Native_/_Expo-000020?style=flat-square&logo=expo&logoColor=white)
+![Godot](https://img.shields.io/badge/Godot_4-478CBF?style=flat-square&logo=godotengine&logoColor=white)
+![Kafka](https://img.shields.io/badge/Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white)
+![Spark](https://img.shields.io/badge/Spark_Structured_Streaming-E25A1C?style=flat-square&logo=apachespark&logoColor=white)
+![NiFi](https://img.shields.io/badge/Apache_NiFi-728E9B?style=flat-square&logo=apachenifi&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
 ![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square&logo=sqlalchemy&logoColor=white)
@@ -115,6 +155,7 @@ Each of these states its own limits in its README, including where the data is s
 
 - **Architecture first.** Each project has a living architecture document, written decisions, and a staged plan.
 - **Rules in code, not in prompts.** Permissions, budgets, and review gates are enforced by the system.
+- **Coverage over clean claims.** A check that did not run, a phase that is not built and a test that did not execute are named, not left to look finished.
 - **Tested and verified.** Tests and integration runs against real databases, with the commit and the command recorded in the README.
 - **Honest about results.** Synthetic or simulated data is labeled as such, weak results are reported next to strong ones, and a missing measurement is named instead of filled in.
 - **Bilingual.** English and Arabic documentation and interfaces, with proper RTL support.
@@ -128,8 +169,9 @@ Each of these states its own limits in its README, including where the data is s
 
 ## Currently
 
-- Building a private product for security review of code and web projects.
-- Finishing the **Information Modeling** set: ten database projects, each with its own repository and documentation.
+- Building **TraceX**, an evidence-first security review tool, with a team.
+- Building **Targo**, a field-sales workspace for promoters and supervisors.
+- Building **Mashwar**, an offline Cairo delivery game in Godot, one phase at a time.
 - Going deeper on multi-agent orchestration, evaluation, and long-term agent memory.
 
 <div align="center">
