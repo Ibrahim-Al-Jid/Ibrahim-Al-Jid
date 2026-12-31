@@ -1,49 +1,31 @@
-# Ibrahim Hamdy
+<img src="assets/timeline-banner.svg" alt="Timeline: 2023 B.Sc. Data Science; October 2025 first repository; January 2026 Power BI portfolio; February 2026 ten ML projects and databases; May 2026 Trendora; September 2026 Data-Analysis-Agent; November 2026 Basira; December 2026 TraceX; 2027 graduating."" width="100%">
 
-**AI engineer building LLM agent systems.** Cairo · graduating 2027 · open to internships and junior roles.
+**Ibrahim Hamdy.** AI engineer building LLM agent systems. Cairo, graduating 2027, open to internships and junior roles.
 
-**[Portfolio →](https://ibrahim-al-jid.github.io/)** · [العربية](README.ar.md) · [Email](mailto:ihamdy1552005@gmail.com)
+[Portfolio](https://ibrahim-al-jid.github.io/) · [Repositories](https://github.com/Ibrahim-Al-Jid?tab=repositories) · [LinkedIn](https://www.linkedin.com/in/ibrahim-al-jid) · [Email](mailto:ihamdy1552005@gmail.com) · [العربية](README.ar.md)
 
 ## What I do
 
-A language model is one component among several here: it plans, calls tools, keeps state, and gets checked by tests and review gates before anything ships. That means the orchestration, the API behind it, the schema, the client, and the container that runs it.
+**Agent systems.** Basira runs five LangGraph roles over a security review of web projects; TraceX reviews source code and makes every finding cite the file, line and digest behind it.
 
-- **Agent systems.** Multi-agent orchestration with tool use, state and review gates. Basira runs five LangGraph roles over a security review of web projects; TraceX reviews source code and makes every finding cite the file, line and digest behind it.
-- **Evaluation.** I publish the number next to the baseline. On 283k real card transactions the fraud model reaches PR-AUC 0.803 and catches 76% of fraud at 0.8 precision.
-- **Data and backends.** The API, the schema, the cache and the tests that hold them together. Trendora runs 131 passing backend tests; Targo runs 132 API test files in CI across one API and four clients.
-- **Arabic interfaces.** Right to left treated as its own case, not a flipped layout. This profile and the portfolio both ship English and Arabic from one set of content.
+**Evaluation.** I publish the number next to the baseline: PR-AUC 0.803 and 76% recall at 0.8 precision on 283k real card transactions.
 
-## Selected projects
+**Data and backends.** 131 backend tests in one product, 132 API test files in CI across one API and four clients in another.
 
-Five projects, each with the number it is measured by. The rest of the work is in the [archive](https://ibrahim-al-jid.github.io/#work) and in my [repositories](https://github.com/Ibrahim-Al-Jid?tab=repositories).
+**Arabic interfaces.** Right to left treated as its own case, not a flipped layout. The portfolio and this profile ship both languages from one set of content.
 
-| Project | What it is | Number |
-| --- | --- | --- |
-| [Basira](https://github.com/Ibrahim-Al-Jid/Basira) | Multi-agent security review of web projects: five LangGraph roles, a 114-check catalog, reports in Arabic and English | 61.5% recall on a 13-file DVWA sample, static checks alone (development score) |
-| [TraceX](https://github.com/Ibrahim-Al-Jid/tracex) | Evidence-first security review of source code: every finding points at the file, line and digest behind it | Three of four phases built; phase 4 specified, not built |
-| Targo (private) | Field-sales platform: promoter and supervisor apps, a supervisor web app and an Arabic owner console over one API | 132 API test files in CI |
-| [Credit Card Fraud Detection](https://github.com/Ibrahim-Al-Jid/credit-card-fraud-detection) | Fraud detection on 283k real transactions, 0.17% fraud rate, chronological split | PR-AUC 0.803, 76% recall at 0.8 precision |
-| [Trendora Control Center](https://github.com/Ibrahim-Al-Jid/Trendora-Control-Center) | Full-stack e-commerce platform with English and Arabic docs and an admin console for operations | 131 tests |
+## The work, and the number it is measured by
 
-Numbers checked against each project's repository on 31 December 2026. Trendora was built by a five-person team. Targo is private, with an architecture walkthrough on request.
+- **Basira** · five LangGraph roles, a 114-check catalog · 61.5% recall on a 13-file DVWA sample, static checks alone (development score)
+- **TraceX** · three of four phases built; phase 4 specified, not built
+- **Targo** · private · 132 API test files in CI across one API and four clients
+- **Credit Card Fraud Detection** · PR-AUC 0.803, 76% recall at 0.8 precision on 283k real transactions
+- **Trendora Control Center** · 131 tests, English and Arabic docs
 
-## How I work
+## Now
 
-- Architecture first: a living document and written decisions per project.
-- Rules in code, not in prompts: permissions, budgets and review gates are enforced by the system.
-- Tests and CI on every commit, and each project states what was and was not run.
-- Baselines and confidence intervals; leaks measured and removed.
-- English and Arabic interfaces, with RTL handled properly.
+Building Basira, a multi-agent security review, and going deeper on orchestration, evaluation and long-term agent memory. Looking for an internship or junior role where the work is measured the same way.
 
-## Research in progress
+---
 
-Each of these names its own limits in its README, including where the data is simulated or a measurement is missing.
-
-- [egycs-bench](https://github.com/Ibrahim-Al-Jid/egycs-bench): benchmark for Egyptian Arabic and English code-switched speech. Only an Arabic control is measured so far.
-- [receipt-extract-ar](https://github.com/Ibrahim-Al-Jid/receipt-extract-ar): Arabic and English receipt field extraction with calibrated confidence and an abstain-and-ask route.
-- [produce-grade-eg](https://github.com/Ibrahim-Al-Jid/produce-grade-eg): tomato grading from phone photos, tested on a synthetic proxy. No field-condition result is claimed.
-- [factory-planner](https://github.com/Ibrahim-Al-Jid/factory-planner): predict-then-optimize production planning on a simulation, and the first result is negative.
-
-## Elsewhere
-
-[Portfolio](https://ibrahim-al-jid.github.io/) · [LinkedIn](https://www.linkedin.com/in/ibrahim-al-jid) · [Email](mailto:ihamdy1552005@gmail.com)
+Numbers checked against each project's repository on 31 December 2026. Trendora was built by a five-person team; Targo is private, with an architecture walkthrough on request.
